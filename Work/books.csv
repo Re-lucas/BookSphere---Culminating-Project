@@ -1,0 +1,401 @@
+id,title,author,genre,rating,isAvailable,borrowCount
+B001,To Kill a Mockingbird,Harper Lee,Classic,4.8,true,42
+B002,1984,George Orwell,Dystopian,4.7,false,38
+B003,Pride and Prejudice,Jane Austen,Romance,4.6,true,35
+B004,The Great Gatsby,F. Scott Fitzgerald,Classic,4.5,true,31
+B005,The Catcher in the Rye,J.D. Salinger,Fiction,4.4,false,29
+B006,The Lord of the Rings,J.R.R. Tolkien,Fantasy,4.9,true,47
+B007,To the Lighthouse,Virginia Woolf,Modernist,4.2,true,22
+B008,The Hobbit,J.R.R. Tolkien,Fantasy,4.7,true,36
+B009,Brave New World,Aldous Huxley,Dystopian,4.5,false,33
+B010,The Alchemist,Paulo Coelho,Philosophical,4.3,true,28
+B011,The Little Prince,Antoine de Saint-Exupéry,Children,4.8,true,41
+B012,The Da Vinci Code,Dan Brown,Thriller,4.1,true,25
+B013,The Shining,Stephen King,Horror,4.6,false,34
+B014,The Odyssey,Homer,Epic,4.7,true,37
+B015,Crime and Punishment,Fyodor Dostoevsky,Psychological,4.8,true,39
+B016,The Picture of Dorian Gray,Oscar Wilde,Gothic,4.5,true,32
+B017,Frankenstein,Mary Shelley,Gothic,4.4,true,27
+B018,The Handmaid's Tale,Margaret Atwood,Dystopian,4.7,false,35
+B019,One Hundred Years of Solitude,Gabriel García Márquez,Magical Realism,4.9,true,45
+B020,The Brothers Karamazov,Fyodor Dostoevsky,Philosophical,4.8,true,40
+B021,War and Peace,Leo Tolstoy,Historical,4.9,true,44
+B022,Anna Karenina,Leo Tolstoy,Romance,4.8,true,41
+B023,Catch-22,Joseph Heller,Satire,4.6,true,33
+B024,The Bell Jar,Sylvia Plath,Autobiographical,4.5,true,30
+B025,Beloved,Toni Morrison,Historical,4.7,true,36
+B026,The Color Purple,Alice Walker,Epistolary,4.6,true,34
+B027,Slaughterhouse-Five,Kurt Vonnegut,Science Fiction,4.7,false,37
+B028,Invisible Man,Ralph Ellison,Social Commentary,4.8,true,39
+B029,The Sun Also Rises,Ernest Hemingway,Modernist,4.5,true,31
+B030,The Road,Cormac McCarthy,Post-Apocalyptic,4.6,true,35
+B031,Lolita,Vladimir Nabokov,Controversial,4.4,true,26
+B032,The Stand,Stephen King,Horror,4.7,true,38
+B033,The Grapes of Wrath,John Steinbeck,Social Novel,4.8,true,40
+B034,The Old Man and the Sea,Ernest Hemingway,Adventure,4.5,true,32
+B035,The Count of Monte Cristo,Alexandre Dumas,Adventure,4.8,true,42
+B036,Les Misérables,Victor Hugo,Historical,4.9,true,46
+B037,The Stranger,Albert Camus,Philosophical,4.6,true,34
+B038,Don Quixote,Miguel de Cervantes,Satire,4.8,true,41
+B039,Jane Eyre,Charlotte Brontë,Gothic,4.7,true,37
+B040,Wuthering Heights,Emily Brontë,Gothic,4.7,true,36
+B041,The Divine Comedy,Dante Alighieri,Epic,4.8,true,40
+B042,The Iliad,Homer,Epic,4.7,true,38
+B043,Moby-Dick,Herman Melville,Adventure,4.6,true,35
+B044,Heart of Darkness,Joseph Conrad,Adventure,4.5,true,31
+B045,Great Expectations,Charles Dickens,Bildungsroman,4.7,true,37
+B046,A Tale of Two Cities,Charles Dickens,Historical,4.7,true,36
+B047,The Adventures of Huckleberry Finn,Mark Twain,Adventure,4.6,true,34
+B048,The Scarlet Letter,Nathaniel Hawthorne,Romance,4.5,true,30
+B049,Madame Bovary,Gustave Flaubert,Realism,4.6,true,33
+B050,The Trial,Franz Kafka,Absurdist,4.7,true,35
+B051,The Metamorphosis,Franz Kafka,Absurdist,4.6,true,33
+B052,The Sound and the Fury,William Faulkner,Modernist,4.5,true,29
+B053,Their Eyes Were Watching God,Zora Neale Hurston,Feminist,4.7,true,36
+B054,The Canterbury Tales,Geoffrey Chaucer,Poetry,4.6,true,34
+B055,Paradise Lost,John Milton,Epic,4.7,true,35
+B056,Ulysses,James Joyce,Modernist,4.8,true,39
+B057,Finnegans Wake,James Joyce,Experimental,4.4,true,25
+B058,The Aeneid,Virgil,Epic,4.7,true,36
+B059,The Republic,Plato,Philosophical,4.8,true,40
+B060,Meditations,Marcus Aurelius,Philosophical,4.7,true,37
+B061,The Prince,Niccolò Machiavelli,Political,4.6,true,34
+B062,Leviathan,Thomas Hobbes,Political,4.5,true,30
+B063,Thus Spoke Zarathustra,Friedrich Nietzsche,Philosophical,4.7,true,36
+B064,Being and Nothingness,Jean-Paul Sartre,Existentialist,4.6,true,33
+B065,The Second Sex,Simone de Beauvoir,Feminist,4.8,true,41
+B066,The Interpretation of Dreams,Sigmund Freud,Psychology,4.5,true,31
+B067,On the Origin of Species,Charles Darwin,Science,4.8,true,42
+B068,The Art of War,Sun Tzu,Military,4.7,true,38
+B069,The Wealth of Nations,Adam Smith,Economics,4.6,true,35
+B070,Capital,Karl Marx,Political,4.7,true,36
+B071,A Brief History of Time,Stephen Hawking,Science,4.8,true,40
+B072,The Selfish Gene,Richard Dawkins,Science,4.7,true,37
+B073,Guns Germs and Steel,Jared Diamond,History,4.6,true,34
+B074,Sapiens,Yuval Noah Harari,History,4.8,true,41
+B075,Thinking Fast and Slow,Daniel Kahneman,Psychology,4.7,true,38
+B076,The Right Stuff,Tom Wolfe,Journalism,4.6,true,35
+B077,Into Thin Air,Jon Krakauer,Adventure,4.7,true,36
+B078,In Cold Blood,Truman Capote,True Crime,4.8,true,40
+B079,The Electric Kool-Aid Acid Test,Tom Wolfe,New Journalism,4.5,true,31
+B080,Fear and Loathing in Las Vegas,Hunter S. Thompson,Gonzo,4.6,true,33
+B081,The Omnivore's Dilemma,Michael Pollan,Food,4.7,true,36
+B082,The Tipping Point,Malcolm Gladwell,Psychology,4.6,true,34
+B083,Blink,Malcolm Gladwell,Psychology,4.5,true,30
+B084,Outliers,Malcolm Gladwell,Psychology,4.6,true,33
+B085,Freakonomics,Steven Levitt,Economics,4.7,true,35
+B086,The Black Swan,Nassim Nicholas Taleb,Philosophy,4.6,true,34
+B087,The God Delusion,Richard Dawkins,Philosophy,4.5,true,29
+B088,The Name of the Rose,Umberto Eco,Historical Mystery,4.7,true,36
+B089,Foucault's Pendulum,Umberto Eco,Conspiracy,4.6,true,33
+B090,If on a winter's night a traveler,Italo Calvino,Postmodern,4.7,true,35
+B091,Invisible Cities,Italo Calvino,Postmodern,4.8,true,39
+B092,One No One and One Hundred Thousand,Luigi Pirandello,Psychological,4.5,true,30
+B093,The Baron in the Trees,Italo Calvino,Fantasy,4.6,true,33
+B094,The Tartar Steppe,Dino Buzzati,Existentialist,4.7,true,35
+B095,The Leopard,Giuseppe Tomasi di Lampedusa,Historical,4.8,true,40
+B096,My Brilliant Friend,Elena Ferrante,Coming-of-Age,4.7,true,37
+B097,The Story of a New Name,Elena Ferrante,Coming-of-Age,4.7,true,36
+B098,Those Who Leave and Those Who Stay,Elena Ferrante,Coming-of-Age,4.6,true,34
+B099,The Story of the Lost Child,Elena Ferrante,Coming-of-Age,4.8,true,41
+B100,The Shadow of the Wind,Carlos Ruiz Zafón,Historical Mystery,4.7,true,38
+B101,The Angel's Game,Carlos Ruiz Zafón,Historical Mystery,4.6,true,35
+B102,The Prisoner of Heaven,Carlos Ruiz Zafón,Historical Mystery,4.5,true,31
+B103,The Labyrinth of the Spirits,Carlos Ruiz Zafón,Historical Mystery,4.7,true,36
+B104,Love in the Time of Cholera,Gabriel García Márquez,Magical Realism,4.8,true,40
+B105,Chronicle of a Death Foretold,Gabriel García Márquez,Novella,4.6,true,34
+B106,The Autumn of the Patriarch,Gabriel García Márquez,Magical Realism,4.5,true,30
+B107,Of Love and Other Demons,Gabriel García Márquez,Magical Realism,4.7,true,35
+B108,Blindness,José Saramago,Allegory,4.8,true,39
+B109,The Gospel According to Jesus Christ,José Saramago,Religious,4.6,true,33
+B110,Death with Interruptions,José Saramago,Fantasy,4.7,true,35
+B111,The Cave,José Saramago,Allegory,4.5,true,30
+B112,The Year of the Death of Ricardo Reis,José Saramago,Historical,4.6,true,33
+B113,The Elephant's Journey,José Saramago,Historical,4.5,true,29
+B114,All the Names,José Saramago,Philosophical,4.7,true,35
+B115,The Stone Raft,José Saramago,Magical Realism,4.6,true,32
+B116,The Double,José Saramago,Psychological,4.5,true,28
+B117,Baltasar and Blimunda,José Saramago,Historical,4.7,true,35
+B118,The History of the Siege of Lisbon,José Saramago,Historical,4.6,true,32
+B119,The Manual of Painting and Calligraphy,José Saramago,Autobiographical,4.4,true,25
+B120,The Cave,José Saramago,Allegory,4.5,true,29
+B121,The Notebook,José Saramago,Diary,4.3,true,23
+B122,The Tale of the Unknown Island,José Saramago,Allegory,4.4,true,26
+B123,Seeing,José Saramago,Political,4.6,true,32
+B124,The City of the Blind,José Saramago,Allegory,4.5,true,29
+B125,The Lives of Things,José Saramago,Short Stories,4.4,true,25
+B126,The Elephant,José Saramago,Short Story,4.3,true,22
+B127,The Centaur,José Saramago,Mythological,4.5,true,28
+B128,The Mirror,José Saramago,Philosophical,4.4,true,25
+B129,Embargo,José Saramago,Short Story,4.2,true,21
+B130,Things,José Saramago,Short Story,4.3,true,22
+B131,The Chair,José Saramago,Short Story,4.1,true,19
+B132,Reflux,José Saramago,Short Story,4.2,true,20
+B133,The Other,José Saramago,Short Story,4.3,true,22
+B134,The Island,José Saramago,Short Story,4.2,true,20
+B135,The Coffin,José Saramago,Short Story,4.1,true,18
+B136,The Dog,José Saramago,Short Story,4.2,true,20
+B137,The Stone,José Saramago,Short Story,4.1,true,18
+B138,The Well,José Saramago,Short Story,4.2,true,19
+B139,The Door,José Saramago,Short Story,4.1,true,17
+B140,The Window,José Saramago,Short Story,4.2,true,19
+B141,The Wall,José Saramago,Short Story,4.1,true,17
+B142,The Road,José Saramago,Short Story,4.2,true,19
+B143,The Bridge,José Saramago,Short Story,4.1,true,17
+B144,The Tower,José Saramago,Short Story,4.2,true,19
+B145,The Mountain,José Saramago,Short Story,4.1,true,17
+B146,The Valley,José Saramago,Short Story,4.2,true,19
+B147,The River,José Saramago,Short Story,4.1,true,17
+B148,The Sea,José Saramago,Short Story,4.2,true,19
+B149,The Sky,José Saramago,Short Story,4.1,true,17
+B150,The Sun,José Saramago,Short Story,4.2,true,19
+B151,The Moon,José Saramago,Short Story,4.1,true,17
+B152,The Star,José Saramago,Short Story,4.2,true,19
+B153,The Cloud,José Saramago,Short Story,4.1,true,17
+B154,The Rain,José Saramago,Short Story,4.2,true,19
+B155,The Snow,José Saramago,Short Story,4.1,true,17
+B156,The Wind,José Saramago,Short Story,4.2,true,19
+B157,The Storm,José Saramago,Short Story,4.1,true,17
+B158,The Lightning,José Saramago,Short Story,4.2,true,19
+B159,The Thunder,José Saramago,Short Story,4.1,true,17
+B160,The Rainbow,José Saramago,Short Story,4.2,true,19
+B161,The Fog,José Saramago,Short Story,4.1,true,17
+B162,The Mist,José Saramago,Short Story,4.2,true,19
+B163,The Dew,José Saramago,Short Story,4.1,true,17
+B164,The Frost,José Saramago,Short Story,4.2,true,19
+B165,The Ice,José Saramago,Short Story,4.1,true,17
+B166,The Fire,José Saramago,Short Story,4.2,true,19
+B167,The Flame,José Saramago,Short Story,4.1,true,17
+B168,The Smoke,José Saramago,Short Story,4.2,true,19
+B169,The Ash,José Saramago,Short Story,4.1,true,17
+B170,The Dust,José Saramago,Short Story,4.2,true,19
+B171,The Sand,José Saramago,Short Story,4.1,true,17
+B172,The Clay,José Saramago,Short Story,4.2,true,19
+B173,The Mud,José Saramago,Short Story,4.1,true,17
+B174,The Rock,José Saramago,Short Story,4.2,true,19
+B175,The Pebble,José Saramago,Short Story,4.1,true,17
+B176,The Boulder,José Saramago,Short Story,4.2,true,19
+B177,The Granite,José Saramago,Short Story,4.1,true,17
+B178,The Marble,José Saramago,Short Story,4.2,true,19
+B179,The Crystal,José Saramago,Short Story,4.1,true,17
+B180,The Diamond,José Saramago,Short Story,4.2,true,19
+B181,The Gold,José Saramago,Short Story,4.1,true,17
+B182,The Silver,José Saramago,Short Story,4.2,true,19
+B183,The Bronze,José Saramago,Short Story,4.1,true,17
+B184,The Iron,José Saramago,Short Story,4.2,true,19
+B185,The Steel,José Saramago,Short Story,4.1,true,17
+B186,The Copper,José Saramago,Short Story,4.2,true,19
+B187,The Tin,José Saramago,Short Story,4.1,true,17
+B188,The Lead,José Saramago,Short Story,4.2,true,19
+B189,The Mercury,José Saramago,Short Story,4.1,true,17
+B190,The Platinum,José Saramago,Short Story,4.2,true,19
+B191,The Titanium,José Saramago,Short Story,4.1,true,17
+B192,The Uranium,José Saramago,Short Story,4.2,true,19
+B193,The Radium,José Saramago,Short Story,4.1,true,17
+B194,The Carbon,José Saramago,Short Story,4.2,true,19
+B195,The Oxygen,José Saramago,Short Story,4.1,true,17
+B196,The Hydrogen,José Saramago,Short Story,4.2,true,19
+B197,The Nitrogen,José Saramago,Short Story,4.1,true,17
+B198,The Helium,José Saramago,Short Story,4.2,true,19
+B199,The Neon,José Saramago,Short Story,4.1,true,17
+B200,The Argon,José Saramago,Short Story,4.2,true,19
+B201,The Silent Patient,Alex Michaelides,Psychological Thriller,4.5,true,28
+B202,Where the Crawdads Sing,Delia Owens,Coming-of-Age,4.8,false,42
+B203,Educated,Tara Westover,Memoir,4.7,true,36
+B204,The Nightingale,Kristin Hannah,Historical Fiction,4.8,true,39
+B205,The Tattooist of Auschwitz,Heather Morris,Historical Fiction,4.6,true,33
+B206,Becoming,Michelle Obama,Memoir,4.9,true,47
+B207,Normal People,Sally Rooney,Literary Fiction,4.5,false,31
+B208,Little Fires Everywhere,Celeste Ng,Domestic Fiction,4.6,true,34
+B209,The Testaments,Margaret Atwood,Dystopian,4.7,true,37
+B210,The Dutch House,Ann Patchett,Family Saga,4.5,true,30
+B211,Such a Fun Age,Kiley Reid,Social Commentary,4.6,true,32
+B212,The Water Dancer,Ta-Nehisi Coates,Historical Fantasy,4.5,true,29
+B213,Olive Kitteridge,Elizabeth Strout,Linked Stories,4.7,true,35
+B214,The Goldfinch,Donna Tartt,Literary Fiction,4.8,false,41
+B215,A Gentleman in Moscow,Amor Towles,Historical Fiction,4.8,true,40
+B216,The Overstory,Richard Powers,Eco-fiction,4.7,true,36
+B217,There There,Tommy Orange,Contemporary,4.6,true,33
+B218,Circe,Madeline Miller,Mythological Fiction,4.8,true,39
+B219,The Immortalists,Chloe Benjamin,Philosophical,4.5,true,30
+B220,Eleanor Oliphant Is Completely Fine,Gail Honeyman,Contemporary,4.6,true,32
+B221,The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,Historical Fiction,4.7,true,35
+B222,An American Marriage,Tayari Jones,Contemporary,4.6,true,33
+B223,The Heart's Invisible Furies,John Boyne,Historical Fiction,4.8,true,40
+B224,Pachinko,Min Jin Lee,Historical Fiction,4.8,true,41
+B225,Homegoing,Yaa Gyasi,Historical Fiction,4.7,true,37
+B226,Sing Unburied Sing,Jesmyn Ward,Southern Gothic,4.6,true,34
+B227,The Underground Railroad,Colson Whitehead,Historical Fiction,4.8,true,39
+B228,Less,Andrew Sean Greer,Comedic Fiction,4.5,true,30
+B229,Lincoln in the Bardo,George Saunders,Experimental,4.6,true,32
+B230,Exit West,Mohsin Hamid,Magical Realism,4.7,true,35
+B231,The Sellout,Paul Beatty,Satire,4.6,true,33
+B232,The Sympathizer,Viet Thanh Nguyen,Historical Fiction,4.8,true,40
+B233,A Little Life,Hanya Yanagihara,Literary Fiction,4.7,true,36
+B234,My Year of Rest and Relaxation,Ottessa Moshfegh,Contemporary,4.5,true,29
+B235,The Vegetarian,Han Kang,Psychological Fiction,4.6,true,32
+B236,Convenience Store Woman,Sayaka Murata,Contemporary,4.5,true,28
+B237,The Friend,Sigrid Nunez,Literary Fiction,4.6,true,31
+B238,There There,Tommy Orange,Contemporary,4.7,true,34
+B239,Severance,Ling Ma,Dystopian,4.6,true,32
+B240,The Great Believers,Rebecca Makkai,Historical Fiction,4.8,true,39
+B241,Asymmetry,Lisa Halliday,Literary Fiction,4.5,true,29
+B242,Washington Black,Esi Edugyan,Historical Fiction,4.7,true,35
+B243,The Mars Room,Rachel Kushner,Literary Fiction,4.6,true,32
+B244,The Idiot,Elif Batuman,Campus Novel,4.5,true,28
+B245,The Power,Naomi Alderman,Dystopian,4.6,true,31
+B246,Autumn,Ali Smith,Experimental,4.5,true,27
+B247,The Ministry of Utmost Happiness,Arundhati Roy,Political Fiction,4.7,true,34
+B248,Home Fire,Kamila Shamsie,Political Fiction,4.6,true,32
+B249,White Teeth,Zadie Smith,Multicultural,4.7,true,35
+B250,Americanah,Chimamanda Ngozi Adichie,Multicultural,4.8,true,38
+B251,The Brief Wondrous Life of Oscar Wao,Junot Díaz,Multicultural,4.7,true,36
+B252,The Kite Runner,Khaled Hosseini,Historical Fiction,4.8,true,41
+B253,A Thousand Splendid Suns,Khaled Hosseini,Historical Fiction,4.8,true,40
+B254,And the Mountains Echoed,Khaled Hosseini,Historical Fiction,4.7,true,36
+B255,The Shadow of the Wind,Carlos Ruiz Zafón,Historical Mystery,4.8,true,39
+B256,The Angel's Game,Carlos Ruiz Zafón,Historical Mystery,4.7,true,35
+B257,The Prisoner of Heaven,Carlos Ruiz Zafón,Historical Mystery,4.6,true,32
+B258,The Labyrinth of the Spirits,Carlos Ruiz Zafón,Historical Mystery,4.8,true,38
+B259,The Club Dumas,Arturo Pérez-Reverte,Literary Mystery,4.6,true,33
+B260,The Flanders Panel,Arturo Pérez-Reverte,Art Mystery,4.5,true,29
+B261,The Seville Communion,Arturo Pérez-Reverte,Religious Mystery,4.6,true,31
+B262,The Nautical Chart,Arturo Pérez-Reverte,Adventure,4.5,true,28
+B263,The Queen of the South,Arturo Pérez-Reverte,Thriller,4.7,true,34
+B264,The Painter of Battles,Arturo Pérez-Reverte,War Fiction,4.6,true,32
+B265,The Siege,Arturo Pérez-Reverte,Historical Fiction,4.7,true,35
+B266,The Tangled Tree,David Quammen,Science,4.6,true,32
+B267,The Song of the Cell,Siddhartha Mukherjee,Medicine,4.7,true,35
+B268,The Emperor of All Maladies,Siddhartha Mukherjee,Medicine,4.9,true,45
+B269,The Gene,Siddhartha Mukherjee,Science,4.8,true,40
+B270,The Body,Bill Bryson,Science,4.7,true,36
+B271,A Short History of Nearly Everything,Bill Bryson,Science,4.8,true,39
+B272,At Home,Bill Bryson,History,4.7,true,35
+B273,The Lost City of the Monkey God,Douglas Preston,Adventure,4.6,true,32
+B274,The Lost City of Z,David Grann,Adventure,4.7,true,34
+B275,Killers of the Flower Moon,David Grann,True Crime,4.8,true,38
+B276,The Devil in the White City,Erik Larson,True Crime,4.7,true,35
+B277,Isaac's Storm,Erik Larson,History,4.6,true,32
+B278,In the Garden of Beasts,Erik Larson,History,4.7,true,34
+B279,Dead Wake,Erik Larson,History,4.6,true,31
+B280,The Splendid and the Vile,Erik Larson,History,4.7,true,34
+B281,The Sixth Extinction,Elizabeth Kolbert,Science,4.8,true,38
+B282,Field Notes from a Catastrophe,Elizabeth Kolbert,Science,4.6,true,32
+B283,Under a White Sky,Elizabeth Kolbert,Science,4.7,true,34
+B284,The Uninhabitable Earth,David Wallace-Wells,Climate,4.6,true,31
+B285,The Order of Time,Carlo Rovelli,Physics,4.7,true,34
+B286,Seven Brief Lessons on Physics,Carlo Rovelli,Physics,4.6,true,31
+B287,Reality Is Not What It Seems,Carlo Rovelli,Physics,4.5,true,28
+B288,The Hidden Life of Trees,Peter Wohlleben,Nature,4.7,true,34
+B289,The Inner Life of Animals,Peter Wohlleben,Nature,4.6,true,31
+B290,The Secret Wisdom of Nature,Peter Wohlleben,Nature,4.5,true,28
+B291,The Secret Network of Nature,Peter Wohlleben,Nature,4.6,true,30
+B292,The Overstory,Richard Powers,Eco-fiction,4.8,true,39
+B293,The Echo Maker,Richard Powers,Literary Fiction,4.6,true,32
+B294,Generosity,Richard Powers,Literary Fiction,4.5,true,28
+B295,Orfeo,Richard Powers,Literary Fiction,4.6,true,31
+B296,The Time of Our Singing,Richard Powers,Historical Fiction,4.7,true,34
+B297,Plowing the Dark,Richard Powers,Literary Fiction,4.5,true,28
+B298,Gain,Richard Powers,Literary Fiction,4.6,true,30
+B299,Galatea 2.2,Richard Powers,Literary Fiction,4.7,true,33
+B300,Operation Wandering Soul,Richard Powers,Literary Fiction,4.5,true,27
+B301,Three Farmers on Their Way to a Dance,Richard Powers,Literary Fiction,4.6,true,30
+B302,Prisoner's Dilemma,Richard Powers,Literary Fiction,4.5,true,27
+B303,The Gold Bug Variations,Richard Powers,Literary Fiction,4.7,true,33
+B304,Bewilderment,Richard Powers,Literary Fiction,4.6,true,31
+B305,The Magicians,Lev Grossman,Fantasy,4.5,true,28
+B306,The Magician King,Lev Grossman,Fantasy,4.6,true,31
+B307,The Magician's Land,Lev Grossman,Fantasy,4.7,true,33
+B308,Codex,Lev Grossman,Thriller,4.4,true,25
+B309,The Silver Arrow,Lev Grossman,Children's,4.5,true,27
+B310,The Wind-Up Bird Chronicle,Haruki Murakami,Magical Realism,4.8,true,39
+B311,Kafka on the Shore,Haruki Murakami,Magical Realism,4.8,true,40
+B312,1Q84,Haruki Murakami,Magical Realism,4.7,true,36
+B313,Norwegian Wood,Haruki Murakami,Coming-of-Age,4.7,true,35
+B314,Hard-Boiled Wonderland and the End of the World,Haruki Murakami,Science Fiction,4.6,true,32
+B315,South of the Border West of the Sun,Haruki Murakami,Romance,4.5,true,29
+B316,Sputnik Sweetheart,Haruki Murakami,Romance,4.6,true,31
+B317,After Dark,Haruki Murakami,Urban Fantasy,4.5,true,28
+B318,Colorless Tsukuru Tazaki and His Years of Pilgrimage,Haruki Murakami,Coming-of-Age,4.6,true,30
+B319,Men Without Women,Haruki Murakami,Short Stories,4.5,true,27
+B320,Blind Willow Sleeping Woman,Haruki Murakami,Short Stories,4.6,true,30
+B321,The Elephant Vanishes,Haruki Murakami,Short Stories,4.5,true,27
+B322,After the Quake,Haruki Murakami,Short Stories,4.6,true,29
+B323,Dance Dance Dance,Haruki Murakami,Magical Realism,4.5,true,26
+B324,A Wild Sheep Chase,Haruki Murakami,Magical Realism,4.6,true,29
+B325,Pinball 1973,Haruki Murakami,Magical Realism,4.4,true,24
+B326,Hear the Wind Sing,Haruki Murakami,Magical Realism,4.3,true,22
+B327,Underground,Haruki Murakami,Non-fiction,4.5,true,26
+B328,What I Talk About When I Talk About Running,Haruki Murakami,Memoir,4.6,true,29
+B329,Absolutely on Music,Haruki Murakami,Music,4.4,true,24
+B330,Novelist as a Vocation,Haruki Murakami,Writing,4.5,true,26
+B331,The Strange Library,Haruki Murakami,Illustrated Fiction,4.4,true,23
+B332,Sleep,Haruki Murakami,Short Story,4.3,true,21
+B333,The Second Bakery Attack,Haruki Murakami,Short Story,4.2,true,19
+B334,The Folklore of Our Times,Haruki Murakami,Short Story,4.1,true,17
+B335,A Slow Boat to China,Haruki Murakami,Short Story,4.2,true,18
+B336,The Dancing Dwarf,Haruki Murakami,Short Story,4.1,true,16
+B337,The Kangaroo Communique,Haruki Murakami,Short Story,4.2,true,18
+B338,The Last Lawn of the Afternoon,Haruki Murakami,Short Story,4.1,true,16
+B339,The Silence,Haruki Murakami,Short Story,4.2,true,18
+B340,The Rise and Fall of Sharpie Cakes,Haruki Murakami,Short Story,4.1,true,15
+B341,The 1963/1982 Girl from Ipanema,Haruki Murakami,Short Story,4.0,true,14
+B342,Lederhosen,Haruki Murakami,Short Story,4.1,true,15
+B343,The Little Green Monster,Haruki Murakami,Short Story,4.0,true,13
+B344,A Window,Haruki Murakami,Short Story,4.1,true,15
+B345,Tony Takitani,Haruki Murakami,Short Story,4.2,true,17
+B346,Hanalei Bay,Haruki Murakami,Short Story,4.1,true,15
+B347,Where I'm Likely to Find It,Haruki Murakami,Short Story,4.0,true,13
+B348,The Kidney-Shaped Stone That Moves Every Day,Haruki Murakami,Short Story,4.1,true,14
+B349,A Shinagawa Monkey,Haruki Murakami,Short Story,4.0,true,12
+B350,The Year of Spaghetti,Haruki Murakami,Short Story,4.1,true,14
+B351,New York Mining Disaster,Haruki Murakami,Short Story,4.0,true,12
+B352,Airplane,Haruki Murakami,Short Story,4.1,true,13
+B353,Chance Traveler,Haruki Murakami,Short Story,4.0,true,11
+B354,The Mirror,Haruki Murakami,Short Story,4.1,true,13
+B355,A Folklore for My Generation,Haruki Murakami,Short Story,4.0,true,11
+B356,Hunting Knife,Haruki Murakami,Short Story,4.1,true,12
+B357,The Ice Man,Haruki Murakami,Short Story,4.0,true,10
+B358,Crabs,Haruki Murakami,Short Story,4.1,true,12
+B359,Man-Eating Cats,Haruki Murakami,Short Story,4.0,true,10
+B360,The Town of Cats,Haruki Murakami,Short Story,4.1,true,11
+B361,UFO in Kushiro,Haruki Murakami,Short Story,4.0,true,9
+B362,The Seventh Man,Haruki Murakami,Short Story,4.1,true,11
+B363,Barn Burning,Haruki Murakami,Short Story,4.0,true,9
+B364,The Wind-Up Bird and Tuesday's Women,Haruki Murakami,Short Story,4.1,true,10
+B365,Family Affair,Haruki Murakami,Short Story,4.0,true,8
+B366,A Perfect Day for Kangaroos,Haruki Murakami,Short Story,4.1,true,10
+B367,Nausea 1979,Haruki Murakami,Short Story,4.0,true,8
+B368,The Second Bakery Attack,Haruki Murakami,Short Story,4.1,true,9
+B369,The Elephant Vanishes,Haruki Murakami,Short Story,4.0,true,7
+B370,Sleep,Haruki Murakami,Short Story,4.1,true,9
+B371,The Fall of the Roman Empire,Haruki Murakami,Short Story,4.0,true,7
+B372,The 1963/1982 Girl from Ipanema,Haruki Murakami,Short Story,4.1,true,8
+B373,Lederhosen,Haruki Murakami,Short Story,4.0,true,6
+B374,The Little Green Monster,Haruki Murakami,Short Story,4.1,true,8
+B375,A Window,Haruki Murakami,Short Story,4.0,true,6
+B376,Tony Takitani,Haruki Murakami,Short Story,4.1,true,7
+B377,Hanalei Bay,Haruki Murakami,Short Story,4.0,true,5
+B378,Where I'm Likely to Find It,Haruki Murakami,Short Story,4.1,true,7
+B379,The Kidney-Shaped Stone That Moves Every Day,Haruki Murakami,Short Story,4.0,true,5
+B380,A Shinagawa Monkey,Haruki Murakami,Short Story,4.1,true,6
+B381,The Year of Spaghetti,Haruki Murakami,Short Story,4.0,true,4
+B382,New York Mining Disaster,Haruki Murakami,Short Story,4.1,true,6
+B383,Airplane,Haruki Murakami,Short Story,4.0,true,4
+B384,Chance Traveler,Haruki Murakami,Short Story,4.1,true,5
+B385,The Mirror,Haruki Murakami,Short Story,4.0,true,3
+B386,A Folklore for My Generation,Haruki Murakami,Short Story,4.1,true,5
+B387,Hunting Knife,Haruki Murakami,Short Story,4.0,true,3
+B388,The Ice Man,Haruki Murakami,Short Story,4.1,true,4
+B389,Crabs,Haruki Murakami,Short Story,4.0,true,2
+B390,Man-Eating Cats,Haruki Murakami,Short Story,4.1,true,4
+B391,The Town of Cats,Haruki Murakami,Short Story,4.0,true,2
+B392,UFO in Kushiro,Haruki Murakami,Short Story,4.1,true,3
+B393,The Seventh Man,Haruki Murakami,Short Story,4.0,true,1
+B394,Barn Burning,Haruki Murakami,Short Story,4.1,true,3
+B395,The Wind-Up Bird and Tuesday's Women,Haruki Murakami,Short Story,4.0,true,1
+B396,Family Affair,Haruki Murakami,Short Story,4.1,true,2
+B397,A Perfect Day for Kangaroos,Haruki Murakami,Short Story,4.0,true,0
+B398,Nausea 1979,Haruki Murakami,Short Story,4.1,true,2
+B399,The Second Bakery Attack,Haruki Murakami,Short Story,4.0,true,0
+B400,The Elephant Vanishes,Haruki Murakami,Short Story,4.1,true,1

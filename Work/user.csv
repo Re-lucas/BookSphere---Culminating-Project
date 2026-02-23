@@ -1,0 +1,11 @@
+username,password,securityQ,securityA,preferences,borrowedBookIds,ratedBookIds,ratingGiven
+emily_jones,BookLover123!,What was your first pet's name?,Whiskers,Fiction|Mystery,B001|B005,B001|B005,5|4
+david_smith,Read@2023!,What is your mother's maiden name?,Johnson,Science Fiction|Adventure,B003|B007,B003,4
+sarah_wilson,LibraryPass1!,What city were you born in?,Seattle,Romance|Historical,B002,,,
+michael_brown,PageTurner99!,What is your favorite book?,HarryPotter,Fantasy|Young Adult,B004|B008,B004|B008,3|5
+jennifer_davis,Chapter123!,What was your childhood nickname?,Jenny,Biography|Non-fiction,B006,,,
+robert_miller,Books4Life!,What is your favorite color?,Blue,Thriller|Horror,B009|B010,B009,4
+lisa_anderson,Reading2023!,What is your favorite author?,Tolkien,Classic|Poetry,B005,,,
+james_taylor,Literature1!,What was your first car?,Toyota,Science|Technology,B007|B010,B007|B010,2|5
+amanda_moore,Bookworm123!,What is your favorite food?,Pizza,Art|Photography,B008,,,
+christopher_lee,ReadMore2023!,What is your favorite movie?,StarWars,History|Politics,B006|B009,B006,3
